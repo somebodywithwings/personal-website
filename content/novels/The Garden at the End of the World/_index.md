@@ -1,7 +1,7 @@
 ---
 title: The Garden at the End of the World
 direction: ltr
-cover: images/covers/a-mid-start-to-a-mid-life.jpg
+cover: images/covers/felan.png
 ---
 # Synopsis
 
