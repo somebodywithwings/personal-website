@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "novels/_index.md",
+                "file": "novels/The Garden at the End of the World/chapter-01.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_index"
+              "title": "chapter-01"
             }
           }
         ]
@@ -188,7 +188,17 @@
   },
   "active": "e644cbdba2b7bef1",
   "lastOpenFiles": [
+    "novels/A Mid Start To A Mid Life/chapter-01.md",
+    "novels/The Garden at the End of the World/chapter-01.md",
+    "novels/The Garden at the End of the World/_index.md",
     "novels/A Mid Start To A Mid Life/_index.md",
+    "novels/I cultivate across lifetimes/chapter-02.md",
+    "novels/The Garden at the End of the World",
+    "novels/I cultivate across lifetimes/chapter-01.md",
+    "novels/I cultivate across lifetimes/_index.md",
+    "novels/_index.md",
+    "novels/I cultivate across lifetimes",
+    "novels/A Mid Start To A Mid Life/Untitled",
     "novels/AIUC/_index.md",
     "novels/AIUC",
     "images/AIUC-cert.png.md",
@@ -205,15 +215,10 @@
     "knowledge/_index.md",
     "knowledge/example-note.md",
     "novels/my-first-novel/_index.md",
-    "novels/A Mid Start To A Mid Life/chapter-01.md",
     "novels/my-first-novel/chapter-02.md",
     "novels/my-first-novel/chapter-01.md",
     "novels/my-first-novel",
-    "novels/_index.md",
     "docs/_index.md",
-    "novels/A Mid Start To A Mid Life/chapter-02.md",
-    "novels/A Mid Start To A Mid Life/chapter-03.md",
-    "novels/A Mid Start To A Mid Life/chapter-04.md",
-    "novels/A Mid Start To A Mid Life/chapter-05.md"
+    "novels/A Mid Start To A Mid Life/chapter-02.md"
   ]
 }
